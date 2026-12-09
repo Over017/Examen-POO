@@ -11,6 +11,6 @@ package com.mycompany.examenpoo;
 public class ExamenPOO {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        System.out.println("prueba");
     }
 }
